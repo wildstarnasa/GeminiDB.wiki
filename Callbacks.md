@@ -35,7 +35,7 @@ When using the profile data type, a common use of the callbacks would be:
 
 ```lua
 function MyAddon:OnInitialize()
-  self.db = LibStub("AceDB-3.0"):New("MyAddonDB", defaults)
+  self.db = Apollo.GetPackage("Gemini:DB-1.0").tPackage:New(self, defaults)
   self.db.RegisterCallback(self, "OnProfileChanged", "RefreshConfig")
   self.db.RegisterCallback(self, "OnProfileCopied", "RefreshConfig")
   self.db.RegisterCallback(self, "OnProfileReset", "RefreshConfig")
