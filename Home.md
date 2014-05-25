@@ -1,5 +1,2 @@
-Welcome to the GeminiDB wiki!
-
-[Data Types](Data-Types)
-
-[Callbacks](Callbacks)
+[API Reference](API-Reference)
+[Tutorial](Tutorial)
