@@ -26,10 +26,10 @@ The following Callbacks are currently implemented:
 * Fires before changing the profile.
 
 **OnDatabaseShutdown(db)**
-* Fires when logging out, just before the database is about to be cleaned of all AceDB metadata.
+* Fires when logging out, just before the database is about to be cleaned of all GeminiDB metadata.
 
-**OnDatabaseRestore(db, addon)**
-* Fires when the database restore occured
+**OnDatabaseStartup(db)**
+* Fires when the database restore occured, or would have occured if no saved variables are present
 
 When using the profile data type, a common use of the callbacks would be:
 
