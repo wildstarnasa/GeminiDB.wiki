@@ -13,7 +13,7 @@ You can use all of those at the same time
 local charName = GameLib.GetPlayerUnit:GetName()
 
 function MyAddon:OnInitialize()
-  self.db = LibStub("AceDB-3.0"):New("MyAddonDB")
+  self.db = Apollo.GetPackage("Gemini:DB-1.0").tPackage:New("MyAddonDB")
   self.db.char.money = GetMoney()
   self.db.global.money[charName] = GetMoney()
 end
