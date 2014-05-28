@@ -29,7 +29,7 @@ The following Callbacks are currently implemented:
 * Fires when logging out, just before the database is about to be cleaned of all GeminiDB metadata.
 
 **OnDatabaseStartup(db)**
-* Fires when the database restore occured, or would have occured if no saved variables are present
+* Fires when the database restore occurs.  Will not fire if no saved variables are present.
 
 When using the profile data type, a common use of the callbacks would be:
 
