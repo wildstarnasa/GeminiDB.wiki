@@ -5,7 +5,7 @@ Simply assigned the result of the New call to where you want to store the databa
 **Note:** Using GeminiDB automatically assigns `OnSave` and `OnRestore` handlers to your Addon and overwriting them will most likely cause the DB to not load properly.
 
 ```lua
-GeminiDBExample = Apollo.GetPackage("Gemini:Addon-1.0").tPackage:NewAddon("GeminiDBExample")
+GeminiDBExample = Apollo.GetPackage("Gemini:Addon-1.1").tPackage:NewAddon("GeminiDBExample")
 
 function GeminiDBExample:OnInitialize()
   self.db = Apollo.GetPackage("Gemini:DB-1.0").tPackage:New(self)
