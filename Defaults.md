@@ -4,7 +4,7 @@ Defaults are defined as a table, and follow the same layout as you would want yo
 Lets start off with a small example:
 
 ```lua
-GeminiDBExample = Apollo.GetPackage("Gemini:Addon-1.0").tPackage:NewAddon("GeminiDBExample")
+GeminiDBExample = Apollo.GetPackage("Gemini:Addon-1.1").tPackage:NewAddon("GeminiDBExample")
 
 local defaults = {
   profile = {
