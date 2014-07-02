@@ -31,6 +31,13 @@ The following Callbacks are currently implemented:
 **OnDatabaseStartup(db)**
 * Fires when the database restore occurs.  Will not fire if no database has been saved previously.
 
+**OnDatabaseImport(db, level, savedData, stopDefault)**
+* Fires when the database restore starts.  This Callback is designed to allow importing from a previous save into GeminiDB.  Will not fire if no data has been saved previously.
+* level - Save level currently occuring
+* savedData - Table containing the data being restored
+* stopDefault - Table with 1 member: bCancelDefault
+  * Set this member to true to prevent GeminiDB from attempting to also load the saved data.  This is inteded to be used only during your first import at the `GameLib.CodeEnumAddonSaveLevel.Account` save level.
+
 When using the profile data type, a common use of the callbacks would be:
 
 ```lua
